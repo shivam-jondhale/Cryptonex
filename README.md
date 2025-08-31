@@ -163,6 +163,15 @@ Use these credentials to log in and explore administrative functionality.
 
 ---
 
+## 👥 Contributions
+
+This project was collaboratively developed with clear responsibilities:
+
+- **Shivam Jondhale** – Spring Boot Developer (Backend, APIs, Security)  
+- **Vaibhavi Kahar** – Frontend Developer & Database Handling  
+- **Shivani Jare** – Testing & QA  
+- **Sneha Ghadge** – DevOps & Deployment  
+
 
 
 
