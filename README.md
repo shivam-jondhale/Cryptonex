@@ -147,6 +147,8 @@ Use these credentials to log in and explore administrative functionality.
 | ------------ | ------------------------ |
 | **Username** | `shivamsss123@gmail.com` |
 | **Password** | `Shivam123`              |
+| **Username** | `vaibhavikahar11@gmail.com` |
+| **Password** | `vaibhavi123`              |
 
 **Admin Permissions**
 
